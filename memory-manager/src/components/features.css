@@ -1,4 +1,3 @@
-/* Gaya tambahan: preset, demo Belady, dan halaman Perbandingan. Memakai variabel tema yang sudah ada. */
 .preset-row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .4rem; }
 .preset-row .lbl { margin-right: .2rem; }
 .preset-hint { margin: .45rem 0 0; font-size: .85rem; opacity: .8; }
