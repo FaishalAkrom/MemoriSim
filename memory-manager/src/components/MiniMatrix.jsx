@@ -1,6 +1,5 @@
 import './features.css'
 
-// Matriks ringkas (read-only) untuk ditampilkan berdampingan. Memakai kelas warna dari matriks utama.
 export default function MiniMatrix({ steps, cap, title, color, faults }) {
   return (
     <div className="mini-matrix">
