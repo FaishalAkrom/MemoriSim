@@ -7,6 +7,8 @@ import StepHistory from '../components/StepHistory.jsx'
 import ResultCard from '../components/ResultCard.jsx'
 import MemoryMatrix from '../components/MemoryMatrix.jsx'
 import StudyDesk from "../components/StudyDesk"
+import BeladyDemo from '../components/BeladyDemo.jsx'
+import { BELADY_SEQUENCE } from '../algorithms/presets.js'
 
 export default function Simulation({ config, setConfig }) {
   const [mode, setMode] = useState('teknis') // 'teknis' | 'analogi'
@@ -67,6 +69,7 @@ export default function Simulation({ config, setConfig }) {
       ) : (
         <>
           <SimulationControls {...{ cap, setCap, text, setText, algo, setAlgo, error, onRun, onReset }} />
+          <BeladyDemo onLoad={() => { setCap(3); setAlgo('FIFO'); setText(BELADY_SEQUENCE.join(', ')); setError('') }} />
           {!run ? (
             <div className="alert info">Atur pengaturan di atas lalu tekan <b>Jalankan Simulasi</b> untuk memulai.</div>
           ) : (
