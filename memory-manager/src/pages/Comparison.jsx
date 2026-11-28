@@ -15,7 +15,6 @@ function conclusion(data) {
 }
 
 export default function Comparison({ config, go }) {
-  // Jumlah slot bisa diubah di sini tanpa mengubah pengaturan di halaman Simulasi.
   const [cap, setCap] = useState(config.cap)
   const runs = useMemo(() => runAll(config.pages, cap), [config.pages, cap])
   const series = useMemo(() => cumulativeFaults(runs), [runs])
