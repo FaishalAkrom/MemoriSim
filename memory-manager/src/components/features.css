@@ -1,0 +1,30 @@
+/* Gaya tambahan: preset, demo Belady, dan halaman Perbandingan. Memakai variabel tema yang sudah ada. */
+.preset-row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .4rem; }
+.preset-row .lbl { margin-right: .2rem; }
+.preset-hint { margin: .45rem 0 0; font-size: .85rem; opacity: .8; }
+
+.belady-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
+.belady-stat { text-align: center; padding: 1rem; border-radius: 18px; border: 1px solid rgba(99, 102, 241, .25); }
+.belady-stat b { display: block; font-size: 2.4rem; line-height: 1.1; }
+.belady-stat.worse b { color: var(--bad); }
+.belady-stat.better b { color: var(--ok); }
+.belady-arrow { text-align: center; font-weight: 700; margin: .2rem 0; }
+.belady-extra { font-size: .9rem; margin-top: .6rem; }
+
+.compare-toolbar { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.compare-toolbar select { min-width: 120px; }
+.behind-list { margin: .6rem 0 0; padding-left: 1.2rem; }
+
+.matrix-trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.mini-matrix { min-width: 0; }
+.mini-matrix-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem;
+  border-top: 4px solid; padding: .45rem .2rem; margin-bottom: .4rem; }
+.mini-matrix-head span { font-size: .85rem; opacity: .85; }
+.matrix-table.mini { font-size: .8rem; }
+.matrix-table.mini th, .matrix-table.mini td { padding: .3rem .35rem; min-width: 30px; }
+.matrix-table.mini .sticky-col { min-width: 42px; }
+.mini-badge { width: 22px; height: 22px; font-size: .75rem; border-radius: 6px; }
+.mini-pill { padding: .1rem .4rem; font-size: .7rem; }
+
+@media (max-width: 1100px) { .matrix-trio { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .belady-pair { grid-template-columns: 1fr; } }
