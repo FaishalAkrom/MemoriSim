@@ -1,6 +1,5 @@
 import { CartesianGrid, Legend, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 
-// Garis dibuat berbeda ketebalannya supaya tetap terlihat saat saling menimpa.
 const WIDTH = { FIFO: 5, LRU: 3.5, Optimal: 2 }
 
 export default function CumulativeChart({ series, runs }) {
